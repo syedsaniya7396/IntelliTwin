@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IntelliTwin</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/js/vendor/codemirror/codemirror.css"><link rel="stylesheet" href="/css/app.css"></head><body>
+<div class="app">
+<aside class="side" id="side"><a class="brand" href="#dashboard"><span class="mark"></span>IntelliTwin</a><nav class="nav" id="nav" aria-label="Main"></nav></aside>
+<div class="main"><header class="top">
+<button class="iconbtn menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+<div class="search"><input id="q" type="search" placeholder="Search modules and skills" aria-label="Search" autocomplete="off"><div class="results" id="results"></div></div>
+<div style="flex:1"></div>
+<div class="rel"><button class="iconbtn" id="bell" aria-label="Notifications">&#128276;<span class="dot" id="dot" hidden></span></button><div class="pop" id="notes"></div></div>
+<div class="rel"><button class="btn ghost sm" id="profBtn"><span id="uname">Account</span></button>
+<div class="pop" id="prof" style="width:200px"><div class="item small muted" id="uemail"></div><a class="item btn ghost sm" style="display:block;margin-top:.4rem" href="#" id="logout2">Log out</a></div></div>
+</header><main id="view" tabindex="-1"></main></div></div>
+<script src="/js/vendor/chart.umd.js"></script>
+<script src="/js/vendor/codemirror/codemirror.js"></script><script src="/js/vendor/codemirror/mode-python.js"></script><script src="/js/vendor/codemirror/mode-clike.js"></script><script src="/js/vendor/codemirror/mode-sql.js"></script><script src="/js/vendor/codemirror/matchbrackets.js"></script><script src="/js/vendor/codemirror/closebrackets.js"></script>
+<script src="/js/api.js"></script><script src="/js/passport_render.js"></script><script src="/js/views_learning.js"></script><script src="/js/views_career.js"></script><script src="/js/views_other.js"></script><script src="/js/views_practice.js"></script><script src="/js/views_center.js"></script><script src="/js/views_progress.js"></script><script src="/js/dashboard.js"></script></body></html>

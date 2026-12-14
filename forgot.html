@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reset your password · IntelliTwin</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/app.css"></head><body>
+<main class="auth"><div class="card">
+<a class="brand" href="/"><span class="mark"></span>IntelliTwin</a>
+<h1 style="margin-top:1.4rem;font-size:1.6rem">Reset your password</h1><p class="muted">Enter your email and we will explain the next step.</p>
+<form id="authForm" data-action="/api/auth/forgot" novalidate><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+<div id="err" class="err" role="alert"></div>
+<button class="btn" style="width:100%;justify-content:center" type="submit">Continue</button></form>
+<p class="small muted" style="margin-top:1.2rem"><a href="/login.html">Back to log in</a></p></div></main><script src="/js/api.js"></script><script src="/js/auth.js"></script></body></html>

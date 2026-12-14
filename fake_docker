@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+"""TEST DOUBLE for the `docker` CLI. It runs the in-container script locally (in a temp dir) so the tests can exercise
+the runner's real command building, stdin protocol, compile/run script and result parsing with real compilers.
+It does NOT provide isolation: Docker's sandboxing itself is not tested here."""
+import base64, os, re, subprocess, sys, tempfile
+
+a = sys.argv[1:]
+if not a or a[0] in ("info", "image", "rm"):
+    sys.exit(0)
+assert a[0] == "run" and a[-3:-1] == ["sh", "-c"], a
+m = re.search(r"echo (\S+) \| base64 -d", a[-1])
+work = tempfile.mkdtemp(prefix="fakedocker-")
+script = base64.b64decode(m.group(1)).decode().replace("/tmp", work)
+open(os.path.join(work, "run.sh"), "w").write(script)
+bin_dir = os.path.join(work, "bin"); os.makedirs(bin_dir)
+os.symlink(sys.executable, os.path.join(bin_dir, "python"))
+env = dict(os.environ, PATH=bin_dir + os.pathsep + os.environ["PATH"], HOME=work)
+sys.exit(subprocess.run(["sh", os.path.join(work, "run.sh")], env=env).returncode)

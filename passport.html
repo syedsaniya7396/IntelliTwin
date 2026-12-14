@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skill Passport · IntelliTwin</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/app.css"></head><body><div style="max-width:1000px;margin:0 auto;padding:1.5rem">
+<a class="brand" href="/"><span class="mark"></span>IntelliTwin</a><h1 style="margin-top:1.2rem">Digital Skill Passport</h1><div id="p"><div class="skel"></div></div></div>
+<script>window.PUBLIC_PAGE=true</script><script src="/js/api.js"></script><script src="/js/passport_render.js"></script>
+<script>(async()=>{const t=new URLSearchParams(location.search).get('t');try{const r=await API.get('/api/public/passport/'+encodeURIComponent(t||''));document.getElementById('p').innerHTML=renderPassport(r.passport)}catch(e){document.getElementById('p').innerHTML='<div class="card"><p>'+esc(e.message)+'</p></div>'}})()</script></body></html>

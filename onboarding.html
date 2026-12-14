@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create your twin · IntelliTwin</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/app.css"></head><body>
+<main class="auth"><div class="card" style="width:min(720px,100%)">
+<a class="brand" href="/"><span class="mark"></span>IntelliTwin</a>
+<h1 style="margin-top:1.2rem;font-size:1.6rem">Create your digital twin</h1>
+<p class="muted">Tell us what you know and where you want to go. Everything you claim starts as self-reported; evidence comes next.</p>
+<form id="ob" novalidate><div id="loading" class="skel"></div>
+<div id="body" hidden>
+<div class="grid g2"><div class="field"><label for="education">Education</label><input id="education" placeholder="B.Tech Computer Science"></div>
+<div class="field"><label for="institution">Institution</label><input id="institution"></div></div>
+<div class="grid g2"><div class="field"><label for="hours">Learning hours per week</label><input id="hours" type="number" min="1" max="80" value="6"></div>
+<div class="field"><label for="interests">Interests</label><input id="interests" placeholder="Backend, data, design"></div></div>
+<h2>Skills you already know</h2><p class="small muted">Tick a skill and choose the level you would claim.</p><div id="skills" class="grid g2" style="gap:0 1rem"></div>
+<h2 style="margin-top:1rem">Careers to explore</h2><div id="careers" class="grid g2" style="gap:0 1rem"></div>
+<div id="err" class="err" role="alert"></div><button class="btn" type="submit">Create my twin</button></div></form></div></main>
+<script src="/js/api.js"></script><script src="/js/onboarding.js"></script></body></html>
